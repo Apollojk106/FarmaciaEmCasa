@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/bottomNavigationView"
+    android:layout_width="match_parent"
+    android:layout_height="72dp"
+    android:background="@drawable/bg_bottom_navigation"
+    android:elevation="8dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="12dp"
+    android:paddingEnd="12dp"
+    android:weightSum="4">
+
+    <ImageView
+        android:id="@+id/btnNavHome"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:layout_weight="1"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:clickable="true"
+        android:contentDescription="@string/menu_title"
+        android:focusable="true"
+        android:padding="2dp"
+        android:src="@drawable/ic_home" />
+
+    <ImageView
+        android:id="@+id/btnNavNotificacoes"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:layout_weight="1"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:clickable="true"
+        android:contentDescription="@string/nav_notificacoes"
+        android:focusable="true"
+        android:padding="2dp"
+        android:src="@drawable/ic_bell" />
+
+    <ImageView
+        android:id="@+id/btnNavPedidos"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:layout_weight="1"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:clickable="true"
+        android:contentDescription="@string/nav_pedidos"
+        android:focusable="true"
+        android:padding="2dp"
+        android:src="@drawable/ic_orders" />
+
+    <ImageView
+        android:id="@+id/btnNavPerfil"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:layout_weight="1"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:clickable="true"
+        android:contentDescription="@string/nav_perfil"
+        android:focusable="true"
+        android:padding="2dp"
+        android:src="@drawable/ic_profile" />
+
+</LinearLayout>

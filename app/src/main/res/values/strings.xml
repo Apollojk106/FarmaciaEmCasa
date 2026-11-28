@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Farmácia em Casa</string>
+    <string name="title_farmacia">FARMÁCIA</string>
+    <string name="subtitle_em_casa">em Casa</string>
+    <string name="slogan_cuidado">CUIDADO QUE CHEGA ATÉ VOCÊ</string>
+    <string name="menu_title">Menu Principal</string>
+    <string name="nav_notificacoes">Notificações</string>
+    <string name="nav_pedidos">Pedidos</string>
+    <string name="nav_perfil">Perfil</string>
+    <string name="hint_pesquisar">Pesquisar</string>
+    <string name="sample_product_name">Paracetamol</string>
+    <string name="sample_product_price">R$ 99,99</string>
+    <string name="desc_add_to_cart">Adicionar ao carrinho</string>
+    <string name="order_sample_1_id">#7137ADS123</string>
+    <string name="order_sample_2_id">#7137A13144</string>
+    <string name="order_status_on_the_way">À Caminho</string>
+    <string name="order_status_delivered">Entregue</string>
+    <string name="solicitados_title">Solicitados</string>
+    <string name="sample_order_name">Nome</string>
+    <string name="sample_order_code">16237183</string>
+    <string name="sample_order_time">18:03-18:07</string>
+    <string name="sample_address_title">Endereço</string>
+    <string name="sample_address_text">Av. Aleatoria Longa, 999 - Cidade Básica, Estado, País</string>
+    <string name="btn_cancelar">Cancelar</string>
+    <string name="btn_prosseguir">Prosseguir</string>
+    <string name="btn_confirmar">Confirmar</string>
+    <string name="payment_method_title">Forma de Pagamento</string>
+    <string name="payment_method_pix">Pix</string>
+    <string name="order_frete">Frete</string>
+    <string name="order_total">Total</string>
+    <string name="order_success_title">Pedido Realizado!</string>
+    <string name="order_success_msg">Seu pedido foi realizado com sucesso!</string>
+    <string name="btn_ok">OK</string>
+</resources>
