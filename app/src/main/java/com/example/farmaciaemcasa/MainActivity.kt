@@ -22,7 +22,7 @@ class MainActivity : AppCompatActivity() {
         }
 
         Handler(Looper.getMainLooper()).postDelayed({
-            val intent = Intent(this@MainActivity, Menu::class.java)
+            val intent = Intent(this@MainActivity, Login::class.java)
             startActivity(intent)
             finish()
         }, 2500)

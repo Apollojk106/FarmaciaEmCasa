@@ -31,4 +31,24 @@
     <string name="order_success_title">Pedido Realizado!</string>
     <string name="order_success_msg">Seu pedido foi realizado com sucesso!</string>
     <string name="btn_ok">OK</string>
+    <string name="login_title">Acessar Conta</string>
+    <string name="hint_usuario">Usuário ou E-mail</string>
+    <string name="hint_senha">Senha</string>
+    <string name="btn_entrar">Entrar</string>
+    <string name="link_esqueceu_senha">Esqueceu a senha?</string>
+    <string name="link_nao_tem_conta">Não possui uma conta? Cadastre-se</string>
+    <string name="login_invalid_credentials">Usuário ou senha incorretos!</string>
+    <string name="register_title">Criar Conta</string>
+    <string name="hint_nome">Nome completo</string>
+    <string name="hint_email">E-mail</string>
+    <string name="hint_cpf">CPF</string>
+    <string name="hint_confirmar_senha">Confirmar Senha</string>
+    <string name="btn_cadastrar">Cadastrar</string>
+    <string name="link_ja_tem_conta">Já possui uma conta? Entrar</string>
+    <string name="register_success_msg">Cadastro realizado com sucesso!</string>
+    <string name="recovery_title">Recuperar Senha</string>
+    <string name="recovery_desc">Informe seu e-mail ou usuário para receber as instruções de redefinição de senha.</string>
+    <string name="btn_enviar_instrucoes">Enviar Instruções</string>
+    <string name="link_voltar_login">Voltar para o Login</string>
+    <string name="recovery_sent_msg">Instruções enviadas para o seu e-mail!</string>
 </resources>
