@@ -83,4 +83,18 @@
     <string name="profile_address_val">Av. Aleatória Longa, 999 - Cidade Básica, SP</string>
     <string name="btn_deslogar">Sair / Deslogar</string>
     <string name="logout_success_msg">Sessão encerrada com sucesso!</string>
+    <string name="notificacoes_header_title">Notificações / Lembretes</string>
+    <string name="active_reminders_header">Seus Lembretes Ativos</string>
+    <string name="reminder_sample_name">Paracetamol 500mg</string>
+    <string name="reminder_frequency_label">Frequência</string>
+    <string name="reminder_frequency_val">A cada 8 horas</string>
+    <string name="reminder_duration_label">Período de tratamento</string>
+    <string name="reminder_duration_val">7 dias</string>
+    <string name="reminder_countdown_val">Falta 5 horas para tomar</string>
+    <string name="add_reminder_title">Adicionar Remédio</string>
+    <string name="hint_nome_remedio">Nome do remédio / pedido</string>
+    <string name="hint_frequencia_horas">Frequência em horas (ex: 8 em 8h)</string>
+    <string name="hint_periodo_dias">Período em dias (ex: 7 dias)</string>
+    <string name="btn_adicionar_lembrete">Adicionar Lembrete</string>
+    <string name="reminder_added_msg">Lembrete adicionado com sucesso!</string>
 </resources>
