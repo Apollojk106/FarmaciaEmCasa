@@ -68,4 +68,19 @@
     <string name="code_empty_email">Por favor, informe seu e-mail ou usuário.</string>
     <string name="link_voltar_login">Voltar para o Login</string>
     <string name="recovery_sent_msg">Instruções enviadas para o seu e-mail!</string>
+    <string name="profile_user_title">Meu Perfil</string>
+    <string name="profile_name_label">Nome</string>
+    <string name="profile_name_val">Cliente Silva</string>
+    <string name="profile_cpf_label">CPF</string>
+    <string name="profile_cpf_val">123.456.789-00</string>
+    <string name="profile_email_label">E-mail</string>
+    <string name="profile_email_val">cliente@farmaciaemcasa.com</string>
+    <string name="profile_phone_label">Telefone</string>
+    <string name="profile_phone_val">(11) 98765-4321</string>
+    <string name="profile_dob_label">Data de Nascimento</string>
+    <string name="profile_dob_val">15/08/1995</string>
+    <string name="profile_address_label">Endereço Cadastrado</string>
+    <string name="profile_address_val">Av. Aleatória Longa, 999 - Cidade Básica, SP</string>
+    <string name="btn_deslogar">Sair / Deslogar</string>
+    <string name="logout_success_msg">Sessão encerrada com sucesso!</string>
 </resources>

@@ -1,6 +1,9 @@
 package com.example.farmaciaemcasa
 
+import android.content.Intent
 import android.os.Bundle
+import android.widget.TextView
+import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
@@ -18,5 +21,14 @@ class Perfil : AppCompatActivity() {
         }
 
         setupBottomNavigation()
+
+        val btnDeslogar = findViewById<TextView>(R.id.btnDeslogar)
+        btnDeslogar?.setOnClickListener {
+            Toast.makeText(this, R.string.logout_success_msg, Toast.LENGTH_SHORT).show()
+            val intent = Intent(this, Login::class.java)
+            intent.flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK
+            startActivity(intent)
+            finish()
+        }
     }
 }
