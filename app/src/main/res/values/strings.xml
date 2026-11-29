@@ -42,6 +42,15 @@
     <string name="hint_nome">Nome completo</string>
     <string name="hint_email">E-mail</string>
     <string name="hint_cpf">CPF</string>
+    <string name="hint_data_nascimento">Data de Nascimento (DD/MM/AAAA)</string>
+    <string name="hint_telefone">Telefone / Celular</string>
+    <string name="hint_cep">CEP</string>
+    <string name="hint_rua">Rua / Avenida</string>
+    <string name="hint_numero">Número</string>
+    <string name="hint_bairro">Bairro</string>
+    <string name="hint_cidade">Cidade / Estado</string>
+    <string name="hint_complemento">Complemento (opcional)</string>
+    <string name="header_endereco">Endereço de Entrega</string>
     <string name="hint_confirmar_senha">Confirmar Senha</string>
     <string name="btn_cadastrar">Cadastrar</string>
     <string name="link_ja_tem_conta">Já possui uma conta? Entrar</string>

@@ -72,6 +72,36 @@
                     android:textSize="15sp" />
 
                 <EditText
+                    android:id="@+id/edtCpf"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginBottom="12dp"
+                    android:autofillHints="none"
+                    android:background="@drawable/bg_input_field"
+                    android:hint="@string/hint_cpf"
+                    android:inputType="number"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:textColor="#064E50"
+                    android:textColorHint="#80064E50"
+                    android:textSize="15sp" />
+
+                <EditText
+                    android:id="@+id/edtDataNascimento"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginBottom="12dp"
+                    android:autofillHints="none"
+                    android:background="@drawable/bg_input_field"
+                    android:hint="@string/hint_data_nascimento"
+                    android:inputType="date"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:textColor="#064E50"
+                    android:textColorHint="#80064E50"
+                    android:textSize="15sp" />
+
+                <EditText
                     android:id="@+id/edtEmail"
                     android:layout_width="match_parent"
                     android:layout_height="50dp"
@@ -87,14 +117,123 @@
                     android:textSize="15sp" />
 
                 <EditText
-                    android:id="@+id/edtCpf"
+                    android:id="@+id/edtTelefone"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginBottom="16dp"
+                    android:autofillHints="phoneNumber"
+                    android:background="@drawable/bg_input_field"
+                    android:hint="@string/hint_telefone"
+                    android:inputType="phone"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:textColor="#064E50"
+                    android:textColorHint="#80064E50"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:text="@string/header_endereco"
+                    android:textColor="#B2DFDB"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <EditText
+                    android:id="@+id/edtCep"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginBottom="12dp"
+                    android:autofillHints="postalCode"
+                    android:background="@drawable/bg_input_field"
+                    android:hint="@string/hint_cep"
+                    android:inputType="number"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:textColor="#064E50"
+                    android:textColorHint="#80064E50"
+                    android:textSize="15sp" />
+
+                <EditText
+                    android:id="@+id/edtRua"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginBottom="12dp"
+                    android:autofillHints="postalAddress"
+                    android:background="@drawable/bg_input_field"
+                    android:hint="@string/hint_rua"
+                    android:inputType="textPostalAddress"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:textColor="#064E50"
+                    android:textColorHint="#80064E50"
+                    android:textSize="15sp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="12dp"
+                    android:orientation="horizontal">
+
+                    <EditText
+                        android:id="@+id/edtNumero"
+                        android:layout_width="0dp"
+                        android:layout_height="50dp"
+                        android:layout_marginEnd="6dp"
+                        android:layout_weight="1"
+                        android:autofillHints="none"
+                        android:background="@drawable/bg_input_field"
+                        android:hint="@string/hint_numero"
+                        android:inputType="number"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:textColor="#064E50"
+                        android:textColorHint="#80064E50"
+                        android:textSize="15sp" />
+
+                    <EditText
+                        android:id="@+id/edtBairro"
+                        android:layout_width="0dp"
+                        android:layout_height="50dp"
+                        android:layout_marginStart="6dp"
+                        android:layout_weight="2"
+                        android:autofillHints="none"
+                        android:background="@drawable/bg_input_field"
+                        android:hint="@string/hint_bairro"
+                        android:inputType="text"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:textColor="#064E50"
+                        android:textColorHint="#80064E50"
+                        android:textSize="15sp" />
+
+                </LinearLayout>
+
+                <EditText
+                    android:id="@+id/edtCidade"
                     android:layout_width="match_parent"
                     android:layout_height="50dp"
                     android:layout_marginBottom="12dp"
                     android:autofillHints="none"
                     android:background="@drawable/bg_input_field"
-                    android:hint="@string/hint_cpf"
-                    android:inputType="number"
+                    android:hint="@string/hint_cidade"
+                    android:inputType="text"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:textColor="#064E50"
+                    android:textColorHint="#80064E50"
+                    android:textSize="15sp" />
+
+                <EditText
+                    android:id="@+id/edtComplemento"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginBottom="16dp"
+                    android:autofillHints="none"
+                    android:background="@drawable/bg_input_field"
+                    android:hint="@string/hint_complemento"
+                    android:inputType="text"
                     android:paddingStart="16dp"
                     android:paddingEnd="16dp"
                     android:textColor="#064E50"
