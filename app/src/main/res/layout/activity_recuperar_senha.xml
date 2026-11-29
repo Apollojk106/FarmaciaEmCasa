@@ -68,7 +68,7 @@
                     android:id="@+id/edtEmailRecuperacao"
                     android:layout_width="match_parent"
                     android:layout_height="50dp"
-                    android:layout_marginBottom="20dp"
+                    android:layout_marginBottom="16dp"
                     android:autofillHints="emailAddress"
                     android:background="@drawable/bg_input_field"
                     android:hint="@string/hint_email"
@@ -80,17 +80,55 @@
                     android:textSize="15sp" />
 
                 <TextView
-                    android:id="@+id/btnEnviarRecuperacao"
+                    android:id="@+id/btnEnviarCodigo"
                     android:layout_width="match_parent"
                     android:layout_height="50dp"
+                    android:layout_marginBottom="16dp"
                     android:background="@drawable/bg_button_confirmar"
                     android:clickable="true"
                     android:focusable="true"
                     android:gravity="center"
-                    android:text="@string/btn_enviar_instrucoes"
+                    android:text="@string/btn_enviar_codigo"
                     android:textColor="#FFFFFF"
                     android:textSize="18sp"
                     android:textStyle="bold" />
+
+                <LinearLayout
+                    android:id="@+id/layoutCodigoContainer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <EditText
+                        android:id="@+id/edtCodigoVerificacao"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:layout_marginBottom="16dp"
+                        android:autofillHints="oneTimeCode"
+                        android:background="@drawable/bg_input_field"
+                        android:hint="@string/hint_codigo_verificacao"
+                        android:inputType="number"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:textColor="#064E50"
+                        android:textColorHint="#80064E50"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/btnConfirmarCodigo"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:background="@drawable/bg_button_prosseguir"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="center"
+                        android:text="@string/btn_confirmar_codigo"
+                        android:textColor="#FFFFFF"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+
+                </LinearLayout>
 
             </LinearLayout>
 

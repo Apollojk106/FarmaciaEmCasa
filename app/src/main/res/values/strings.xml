@@ -58,6 +58,14 @@
     <string name="recovery_title">Recuperar Senha</string>
     <string name="recovery_desc">Informe seu e-mail ou usuário para receber as instruções de redefinição de senha.</string>
     <string name="btn_enviar_instrucoes">Enviar Instruções</string>
+    <string name="btn_enviar_codigo">Enviar Código</string>
+    <string name="hint_codigo_verificacao">Digite o código enviado</string>
+    <string name="btn_confirmar_codigo">Confirmar Código</string>
+    <string name="code_popup_title">Código Enviado!</string>
+    <string name="code_popup_msg">Um código de verificação foi enviado para o seu e-mail.</string>
+    <string name="code_success_msg">Código confirmado! Instruções de redefinição enviadas.</string>
+    <string name="code_invalid_msg">Código de verificação incorreto!</string>
+    <string name="code_empty_email">Por favor, informe seu e-mail ou usuário.</string>
     <string name="link_voltar_login">Voltar para o Login</string>
     <string name="recovery_sent_msg">Instruções enviadas para o seu e-mail!</string>
 </resources>
